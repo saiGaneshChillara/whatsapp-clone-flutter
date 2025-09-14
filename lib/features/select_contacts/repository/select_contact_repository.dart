@@ -4,7 +4,7 @@ import 'package:flutter_contacts/flutter_contacts.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:myapp/common/utils/utils.dart';
 import 'package:myapp/models/user_model.dart';
-import 'package:myapp/screens/mobile_chat_screen.dart';
+import 'package:myapp/features/chat/screens/mobile_chat_screen.dart';
 
 final selectContactsRepositoryProvider = Provider(
   (ref) =>

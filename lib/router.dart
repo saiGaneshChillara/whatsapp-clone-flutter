@@ -4,7 +4,7 @@ import 'package:myapp/features/auth/screens/login_screen.dart';
 import 'package:myapp/features/auth/screens/otp_screen.dart';
 import 'package:myapp/features/auth/screens/user_info_screen.dart';
 import 'package:myapp/features/select_contacts/screens/select_contacts_screen.dart';
-import 'package:myapp/screens/mobile_chat_screen.dart';
+import 'package:myapp/features/chat/screens/mobile_chat_screen.dart';
 
 Route<dynamic> generateRoute(RouteSettings settings) {
   switch (settings.name) {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:myapp/colors.dart';
 import 'package:myapp/widgets/chat_appbar.dart';
-import 'package:myapp/widgets/chat_list.dart';
+import 'package:myapp/features/chat/widgets/chat_list.dart';
 import 'package:myapp/widgets/contacts_list.dart';
 import 'package:myapp/widgets/web_profile_bar.dart';
 import 'package:myapp/widgets/web_search_bar.dart';
@@ -48,7 +48,7 @@ class WebLayoutScreen extends StatelessWidget {
                   height: 20,
                 ),
                 const Expanded(
-                  child: ChatList(),
+                  child: ChatList(reciverUserId: "",),
                 ),
                 Container(
                   height: MediaQuery.of(context).size.height * 0.07,
